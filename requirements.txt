@@ -1,0 +1,6 @@
+django //pipinstalldjango
+djangorestframework //pipinstalldjangorestframework
+pillow //pipinstallpillow
+gunicorn
+python-dotenv
+psycopg2-binary
