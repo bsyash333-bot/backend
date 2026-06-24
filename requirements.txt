@@ -1,6 +1,6 @@
-django //pipinstalldjango
-djangorestframework //pipinstalldjangorestframework
-pillow //pipinstallpillow
+django
+djangorestframework 
+pillow 
 gunicorn
 python-dotenv
 psycopg2-binary
